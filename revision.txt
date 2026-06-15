@@ -1,0 +1,5 @@
+buat file issue.md berdasarkan plan berikut:
+- masih ada image yang tidak rounded
+- section 'another to stay' semua list ganti menggunakan gambar yang ada pada list pertama
+
+buatkan langkah-langkah yang sangat detail,sangat jelas, dan sangat mudah dipahami karena akan di implementasi oleh junior developer atau model AI yang murah (TOLONG INGAT INI!)
