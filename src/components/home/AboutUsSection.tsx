@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion'
+import { ExploreButton } from '../ui/ExploreButton'
 
 const containerVariants = {
   hidden: { opacity: 0 },
@@ -24,8 +25,8 @@ const itemVariants = {
 
 export default function AboutUsSection() {
   return (
-    <section id="about" className="w-full bg-[#f5f5f5] px-6 pt-20 md:px-12 lg:px-16 lg:pt-32 flex justify-center overflow-hidden">
-      <div className="mx-auto w-full max-w-7xl flex flex-col gap-12 lg:gap-24 items-start">
+    <section id="about" className="w-full bg-[#f5f5f5] px-6 md:px-12 xl:px-[53px] pt-[40px] flex justify-center overflow-hidden">
+      <div className="w-full flex flex-col gap-12 lg:gap-24 items-start">
         {/* Header row */}
         <motion.div
           initial="hidden"
@@ -42,7 +43,7 @@ export default function AboutUsSection() {
           </motion.div>
           <motion.h2
             variants={itemVariants}
-            className="font-['Canela_Condensed_Trial','Fraunces',serif] font-light text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-black tracking-tight leading-tight w-full lg:max-w-2xl"
+            className="font-canela font-light text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-black tracking-tight leading-tight w-full lg:max-w-2xl"
           >
             Inspired by harmony between people, space, and nature
           </motion.h2>
@@ -63,7 +64,7 @@ export default function AboutUsSection() {
           >
             <img
               src="/assets/about/about-img-1.png"
-              className="w-full h-[400px] md:h-[550px] lg:h-[600px] object-cover rounded-2xl shadow-md"
+              className="w-full h-[400px] md:h-[550px] lg:h-[600px] object-cover rounded-none shadow-md"
               alt="Villa Hita Living Area"
             />
             <div className="w-full flex flex-col gap-6">
@@ -86,7 +87,7 @@ export default function AboutUsSection() {
           >
             <img
               src="/assets/about/about-img-2.png"
-              className="w-full sm:w-[291px] lg:w-full h-[300px] md:h-[350px] object-cover rounded-2xl shadow-md lg:ml-auto"
+              className="w-full sm:w-[291px] lg:w-full h-[300px] md:h-[350px] object-cover rounded-none shadow-md lg:ml-auto"
               alt="Villa Hita Courtyard"
             />
             <p className="font-['Plus_Jakarta_Sans',sans-serif] font-normal text-base md:text-lg text-neutral-700 text-left lg:text-right tracking-tight w-full leading-relaxed max-w-sm lg:max-w-none">
@@ -112,7 +113,7 @@ export default function AboutUsSection() {
             harmony. More than a place to stay, it is a place to feel, to breathe, and to simply be.
           </motion.p>
 
-          <motion.div variants={itemVariants} className="w-full overflow-hidden rounded-3xl shadow-lg">
+          <motion.div variants={itemVariants} className="w-full overflow-hidden rounded-none shadow-lg">
             <img
               src="/assets/about/about-img-3.png"
               className="w-full h-[300px] sm:h-[450px] lg:h-[600px] xl:h-[700px] object-cover hover:scale-[1.01] transition-transform duration-700"
@@ -121,22 +122,10 @@ export default function AboutUsSection() {
           </motion.div>
 
           <motion.div variants={itemVariants} className="w-full flex justify-center mt-6">
-            <a
+            <ExploreButton
               href="#projects"
-              className="flex flex-col gap-[6px] items-center w-[194px] group no-underline mt-[40px] lg:mt-0"
-            >
-              <div className="w-full flex items-center justify-between cursor-pointer">
-                <span className="font-['Plus_Jakarta_Sans',sans-serif] font-medium text-base lg:text-lg text-[#0a0908] tracking-wider uppercase group-hover:text-[#c6ac8f] transition-colors">
-                  Explore Villas
-                </span>
-                <img
-                  src="/assets/about/arrow-up-right.svg"
-                  className="w-[20px] h-[20px] group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform duration-300"
-                  alt=""
-                />
-              </div>
-              <div className="w-full h-[1px] bg-black/20 group-hover:bg-[#c6ac8f] transition-colors" />
-            </a>
+              className="mt-[40px] lg:mt-0"
+            />
           </motion.div>
         </motion.div>
       </div>

@@ -243,8 +243,8 @@ export default function AmenitiesSection() {
   }
 
   return (
-    <section id="amenities" className="w-full bg-[#f5f5f5] px-6 pt-20 md:px-12 lg:px-16 lg:pt-32 flex justify-center overflow-hidden">
-      <div className="mx-auto w-full max-w-7xl flex flex-col gap-12 lg:gap-20 items-start">
+    <section id="amenities" className="w-full bg-[#f5f5f5] pt-[40px] px-6 md:px-12 xl:px-[53px] flex justify-center overflow-hidden">
+      <div className="w-full flex flex-col gap-12 lg:gap-20 items-start">
         
         {/* Header row */}
         <motion.div
@@ -262,7 +262,7 @@ export default function AmenitiesSection() {
           </motion.div>
           <motion.h2
             variants={itemVariants}
-            className="font-['Canela_Condensed_Trial','Fraunces',serif] font-light text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-black tracking-tight leading-tight w-full lg:max-w-3xl"
+            className="font-canela font-light text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-black tracking-tight leading-tight w-full lg:max-w-3xl"
           >
             Curated For Effortless Comfort And Quiet Luxury
           </motion.h2>
@@ -356,7 +356,7 @@ export default function AmenitiesSection() {
                 className="flex flex-col gap-6"
               >
                 <div>
-                  <h3 className="font-['Canela_Condensed_Trial','Fraunces',serif] font-light text-3xl md:text-4xl text-black tracking-tight mb-4">
+                  <h3 className="font-canela font-light text-3xl md:text-4xl text-black tracking-tight mb-4">
                     {currentTab.title}
                   </h3>
                   <p className="font-['Plus_Jakarta_Sans',sans-serif] font-normal text-base md:text-lg text-neutral-600 leading-relaxed">

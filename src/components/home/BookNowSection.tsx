@@ -1,5 +1,4 @@
 import { motion } from 'framer-motion'
-import { Button } from '#/components/ui/button'
 
 const bgImage = "/assets/book-now/bg.png"
 
@@ -49,30 +48,29 @@ export default function BookNowSection() {
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true, margin: "-100px" }}
-        className="relative z-10 w-full max-w-[1150px] mx-auto px-6 flex flex-col items-center gap-[24px] sm:gap-[30px] md:gap-[37px] h-full justify-end pb-[97px]"
+        className="relative z-10 w-full max-w-[1150px] mx-auto flex flex-col items-center gap-[24px] sm:gap-[30px] lg:gap-[40px] h-full justify-end pb-[97px]"
       >
         <motion.h2
           variants={itemVariants}
-          className="font-['Canela_Condensed_Trial','Fraunces',serif] text-3xl sm:text-5xl md:text-6xl lg:text-[64px] font-light leading-tight tracking-[-0.02em] text-[#f5f5f5] max-w-4xl text-center"
+          className="font-canela text-3xl sm:text-5xl md:text-6xl lg:text-[64px] font-normal leading-tight tracking-[-1.28px] text-[#f5f5f5] max-w-4xl text-center capitalize"
         >
-          A private escape, thoughtfully prepared for you
+          A Private Escape, Thoughtfully Prepared For You
         </motion.h2>
 
         <motion.p
           variants={itemVariants}
-          className="font-['Plus_Jakarta_Sans',sans-serif] text-sm sm:text-base md:text-xl lg:text-[24px] font-medium leading-relaxed tracking-[-0.02em] text-white max-w-3xl text-center whitespace-pre-line opacity-90"
+          className="font-['Plus_Jakarta_Sans',sans-serif] text-sm sm:text-base md:text-xl lg:text-[20px] font-medium leading-relaxed tracking-[-0.4px] text-[#f5f5f5] max-w-3xl text-center whitespace-pre-line"
         >
           Reserve your villa and experience a space where beauty, balance, and quiet comfort come together.
           {"\n"}Every detail is designed to welcome you with ease.
         </motion.p>
 
         <motion.div variants={itemVariants} className="mt-2">
-          <Button
-            variant="outline"
-            className="w-[180px] h-[54px] sm:w-[220px] sm:h-[64px] md:w-[262px] md:h-[76px] rounded-none border border-[#f5f5f5] hover:bg-[#f5f5f5] hover:text-[#0a0908] bg-transparent text-white font-['Plus_Jakarta_Sans',sans-serif] font-semibold text-xs sm:text-sm md:text-[24px] tracking-[-0.02em] uppercase transition-all duration-300 cursor-pointer shadow-[0px_4px_4px_rgba(0,0,0,0.25)] flex items-center justify-center px-0 py-0"
+          <button
+            className="w-[180px] h-[54px] sm:w-[220px] sm:h-[64px] md:w-[262px] md:h-[76px] rounded-none border border-[#F5F5F5] hover:bg-[#F5F5F5] hover:text-[#0A0908] bg-transparent text-[#F5F5F5] font-['Plus_Jakarta_Sans',sans-serif] font-semibold text-xs sm:text-sm md:text-[20px] tracking-[-0.4px] uppercase transition-all duration-300 cursor-pointer shadow-[0px_4px_4px_rgba(0,0,0,0.25)] flex items-center justify-center px-0 py-0"
           >
             Reserve
-          </Button>
+          </button>
         </motion.div>
       </motion.div>
     </section>

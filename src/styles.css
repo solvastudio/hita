@@ -11,6 +11,8 @@
 
 @theme {
   --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-canela: "Canela Condensed Trial", "Fraunces", serif;
+  --font-canela-deck: "Canela Deck Trial", "Fraunces", serif;
 }
 
 :root {

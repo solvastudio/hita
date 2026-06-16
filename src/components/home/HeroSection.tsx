@@ -38,26 +38,27 @@ export default function HeroSection() {
           className="h-full w-full object-cover object-center"
           src={imgRectangle7}
         />
-        <div className="absolute inset-0 bg-[#0a0908]/40" />
+        {/* Overlay Darken (Opacity 40% matching Figma) */}
+        <div className="absolute inset-0 bg-[rgba(10,9,8,0.4)]" />
       </div>
 
-      {/* Headings */}
+      {/* Headings - Typography Layout Change */}
       <motion.div
         variants={containerVariants}
         initial="hidden"
         animate="visible"
-        className="relative z-10 w-full flex flex-col items-center justify-center text-center px-6"
+        className="relative z-10 w-full max-w-[800px] flex flex-col gap-2 md:gap-4 px-6 md:px-0"
       >
         <motion.h1
           variants={itemVariants}
-          className="font-['Canela_Condensed_Trial','Fraunces',serif] text-4xl sm:text-6xl md:text-7xl lg:text-[90px] xl:text-[96px] font-light tracking-[-0.02em] leading-none text-white"
+          className="font-canela text-5xl sm:text-6xl md:text-7xl lg:text-[96px] font-normal tracking-[-1.92px] leading-normal text-[#f5f5f5] text-left"
         >
           Designed for Beauty.
         </motion.h1>
 
         <motion.h1
           variants={itemVariants}
-          className="font-['Canela_Condensed_Trial','Fraunces',serif] text-4xl sm:text-6xl md:text-7xl lg:text-[90px] xl:text-[96px] font-light tracking-[-0.02em] leading-none text-white"
+          className="font-canela text-5xl sm:text-6xl md:text-7xl lg:text-[96px] font-normal tracking-[-1.92px] leading-normal text-[#f5f5f5] text-right self-stretch"
         >
           Rooted in Balance.
         </motion.h1>

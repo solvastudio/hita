@@ -17,7 +17,7 @@ export default function ContactSection() {
   }
 
   return (
-    <section id="contact" className="relative w-full bg-[#0e0d0c] px-6 py-24 md:px-12 md:py-32">
+    <section id="contact" className="relative w-full bg-[#0e0d0c] py-24 md:py-32">
       <div className="mx-auto max-w-[1440px]">
         <div className="grid grid-cols-1 gap-16 lg:grid-cols-2 lg:gap-24">
           

@@ -43,11 +43,11 @@ export default function HomeHeader() {
 
   return (
     <>
-      <header className="absolute top-0 left-0 right-0 z-50 flex items-center justify-between px-6 py-8 md:px-12 md:py-10 xl:absolute xl:top-[47px] xl:left-[53px] xl:right-[53px] xl:h-[43px] xl:w-auto xl:p-0">
+      <header className="absolute w-full top-0 left-0 right-0 z-50 flex items-center justify-between px-6 py-8 md:px-12 md:py-10 xl:px-[53px] xl:top-[47px] xl:h-[43px]">
         {/* Logo */}
         <Link
           to="/"
-          className="font-['Canela_Deck_Trial','Fraunces',serif] text-[36px] font-normal not-italic leading-normal text-white tracking-[-0.72px] no-underline select-none flex items-center h-[43px]"
+          className="font-canela-deck text-[36px] font-normal not-italic leading-normal text-white tracking-[-0.72px] no-underline select-none flex items-center h-[43px]"
         >
           HITA
         </Link>

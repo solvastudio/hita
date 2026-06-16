@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
+import { ExploreButton } from '../ui/ExploreButton'
 
 interface Villa {
   id: string
@@ -116,8 +117,8 @@ export default function CollectionSection() {
   }
 
   return (
-    <section id="collection" className="w-full bg-[#f5f5f5] px-6 py-20 md:px-12 lg:px-16 lg:py-32 flex justify-center overflow-hidden">
-      <div className="mx-auto w-full max-w-7xl flex flex-col gap-12 lg:gap-20 items-start">
+    <section id="collection" className="w-full bg-[#f5f5f5] py-[40px] px-6 md:px-12 xl:px-[53px] flex justify-center overflow-hidden">
+      <div className="w-full flex flex-col gap-12 lg:gap-20 items-start">
         
         {/* Header Block */}
         <motion.div
@@ -135,7 +136,7 @@ export default function CollectionSection() {
           </motion.div>
           <motion.h2
             variants={itemVariants}
-            className="font-['Canela_Condensed_Trial','Fraunces',serif] font-light text-3xl sm:text-4xl md:text-5xl lg:text-[64px] text-[#0a0908] text-center tracking-tight leading-tight w-full max-w-4xl"
+            className="font-canela font-light text-3xl sm:text-4xl md:text-5xl lg:text-[64px] text-[#0a0908] text-center tracking-tight leading-tight w-full max-w-4xl"
           >
             A curated collection of spaces, each with its own sense of balance
           </motion.h2>
@@ -178,7 +179,7 @@ export default function CollectionSection() {
                 >
                   {/* Title and Location */}
                   <div className="flex flex-col gap-2">
-                    <h3 className="font-['Canela_Condensed_Trial','Fraunces',serif] text-4xl lg:text-[64px] font-light text-[#0a0908] uppercase leading-none tracking-tight">
+                    <h3 className="font-canela text-4xl lg:text-[64px] font-light text-[#0a0908] uppercase leading-none tracking-tight">
                       {currentVilla.name}
                     </h3>
                     <p className="font-['Plus_Jakarta_Sans',sans-serif] text-lg lg:text-[24px] text-[#0a0908] tracking-tight">
@@ -207,21 +208,9 @@ export default function CollectionSection() {
                     </div>
 
                     {/* Explore Link */}
-                    <div className="relative pb-[6px] border-b border-[#0a0908]">
-                      <a
-                        href={`#explore-${currentVilla.id}`}
-                        className="group flex items-center gap-[10px]"
-                      >
-                        <span className="font-['Plus_Jakarta_Sans',sans-serif] text-sm lg:text-[24px] font-medium text-[#0a0908] tracking-tight">
-                          Explore Villas
-                        </span>
-                        <img
-                          src="/assets/villas/vector-arrow.svg"
-                          alt="Arrow icon"
-                          className="w-[20px] h-[20px] object-contain transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
-                        />
-                      </a>
-                    </div>
+                    <ExploreButton
+                      href={`#explore-${currentVilla.id}`}
+                    />
 
                   </div>
                 </motion.div>

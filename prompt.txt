@@ -30,7 +30,7 @@ These rules define how to translate Figma inputs into code for this project and 
 - Strive for 1:1 visual parity with the Figma design. When conflicts arise, prefer design‑system tokens and adjust spacing or sizes minimally to match visuals.
 - Validate the final UI against the Figma screenshot for both look and behavior.
 
-link frame: https://www.figma.com/design/hZ6zrbV0QkjexO2AeKiTKf/Hito?node-id=1-217&m=dev
+link frame: https://www.figma.com/design/hZ6zrbV0QkjexO2AeKiTKf/Hito?node-id=52-239&m=dev (revision footer section)
 
-buatkan langkah-langkah yang sangat detail,sangat jelas, dan sangat mudah dipahami karena akan di implementasi oleh junior developer atau model AI yang murah (TOLONG INGAT INI!)
+buatkan langkah-langkah yang sangat detail,sangat jelas, dan sangat mudah dipahami karena akan di implementasi oleh junior developer atau model AI yang murah (TOLONG INGAT INI JANGAN IMPLEMENTASI!)
 
